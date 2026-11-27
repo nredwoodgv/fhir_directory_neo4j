@@ -11,3 +11,10 @@ __pycache__/
 data/
 logs/
 import/
+# Smoke-test and deploy runtime artifacts
+.env.smoke
+.env.smoketest
+.smoke/
+data_downloads/
+deploy/aws/.state/
+deploy/gcp/.state/
