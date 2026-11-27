@@ -13,6 +13,7 @@ from .organization_affiliation import OrganizationAffiliationImporter
 from .endpoint import EndpointImporter
 from .location import LocationImporter
 from .healthcare_service import HealthcareServiceImporter
+from .insurance_plan import InsurancePlanImporter
 from .mr_normalizer import MRNormalizer
 from .registry import FileFormat, detect_format, get_source_format_string, normalize_stem, STEM_MAP
 from .discovery import discover_fhir_files
@@ -28,6 +29,7 @@ __all__ = [
     'EndpointImporter',
     'LocationImporter',
     'HealthcareServiceImporter',
+    'InsurancePlanImporter',
     'MRNormalizer',
     'FileFormat',
     'detect_format',
